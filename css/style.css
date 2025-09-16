@@ -1,0 +1,226 @@
+
+* {
+  font-family: "Outfit", sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+  color: initial;
+}
+i{
+   cursor: pointer;
+}
+/* End Global Variables */
+header {
+    height: 70px;
+    background-color: rgb(237, 237, 237);
+    padding: 10px 0;
+    position: fixed;
+    right: 0;
+    left: 0;
+    top: 0;
+    z-index: 333;
+}
+.header-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-content  .brand {
+    font-size: 32px;
+    text-decoration: none;
+    color:black;
+    margin-left: 20px;
+}
+.brand{
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  letter-spacing: 4px;
+  text-shadow: 4px 4px 4px black;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+  
+}
+nav  li a {
+    display: block;
+    color:black;
+    min-width: 80px;
+    padding: 5px;
+    margin: 0px 5px;
+}
+
+/* **********************form***************************** */
+.section-form {
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    width: 50%;
+    text-align: center;
+    background-color:gainsboro;
+    border-radius: 5px;
+    padding: 20px;
+}
+.section-form  h2 {
+    font-size: 50px;
+    letter-spacing: 2px;
+    color:black;
+}
+.section-form  form input {
+    margin: 5px 0;
+    height: 30px;
+    border: 1px  solid #ddd;
+    padding: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    outline: none;
+}
+
+.mybtn{
+    font-size: 25px;
+    text-transform: uppercase;
+    height: auto;
+    cursor: pointer;
+}
+.section-form form  input[type="submit"]:hover {
+    opacity: .5;
+}
+
+nav  ul#user_info {
+    display: none;
+}
+/* //////////////////////////////////////////////////////////// */
+.product-card {
+  border-radius: 12px;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border-color: blue;
+
+}
+
+.product-img {
+  height: 50%;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+.product-img:hover{
+    height: auto;
+}
+.footer .social-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+.footer{
+    background-color: rgb(237, 237, 237);
+    bottom: 0;
+}
+
+.footer .social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #ffffff1a;
+  color: #fff;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.footer .social-icon:hover {
+  background-color:blue;
+  transform: translateY(-3px);
+  color: #fff;
+}
+
+/* ///// */
+.product_item {
+    padding: 0%;
+    height: 100% ;
+    overflow: hidden;
+}
+.product_item_img {
+    width: 100%;
+    /* height: 55%; */
+    transition: width,height,1ms;
+}
+.product_item_img:hover{
+  width: 150%;
+  height: 60%;
+}
+.product_item .fav {
+    cursor: pointer;
+    font-size: 25px;
+}  
+#favIcon{
+  font-size: 50px;
+}
+/* ////////////////////////////////////////////////////////////////////// */
+
+nav ul#user_info li i {
+    color: #fff;
+    font-size: 25px;
+    cursor: pointer;
+}
+nav ul#user_info li{
+    margin: 0px 10px;
+    position: relative;
+    right: 0;
+}
+nav ul#user_info li .badge {
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    color:red;
+    text-align: center;
+    display: block;
+    top:-11px;
+    right:-13px;
+    font-size: 16px;
+    cursor: pointer;
+}
+/* /////////////////////////////////// */
+.itemInCart{
+  border: 1px solid gray;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+.itemInCart:hover{
+  border: 1px solid blue;
+  cursor: pointer;
+}
+.carts_products {
+    position: absolute;
+    width:310px;
+    transform: translate(-40px,0);
+    background-color: #eaeaea;
+    top: 56px;
+    right: -40;
+    border: 1px solid black;
+    display: none;
+}
+.carts_products a {
+   display: block;
+   color: #000;
+   margin: 4px 0;
+   padding: 0;
+   /* background-color: ; */
+   color:black;
+   text-align: center;
+   text-decoration: none;
+}
+.carts_products button{
+  height: 20px;
+  line-height: 20px;
+  padding: 1px 11px;
+}
